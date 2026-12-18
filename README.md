@@ -1,16 +1,10 @@
 # Titanic Dataset Project
 
+Task for the Git and GitHub section.
+
 ## About
-Git & GitHub section task. The project contains the Titanic dataset downloaded from Kaggle
-(`Titanic-Dataset.csv`), uploaded to GitHub using the commands from the section.
+This repository has the Titanic dataset that I downloaded from Kaggle (Titanic-Dataset.csv).
+The data has 891 passengers and columns like Survived, Pclass, Sex, Age, Fare and Embarked.
 
 ## Dataset
 Source: Kaggle - Titanic Dataset (yasserh/titanic-dataset)
-
-## Commands used
-git init
-git add .
-git commit -m "message"
-git remote add origin <URL>
-git branch -M main
-git push -u origin main
